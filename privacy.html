@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Engagement Predictor</title>
+<style>
+  :root { --paper:#FAF8F4; --ink:#211D15; --dim:#6E6759; --hair:#EBE6DC; --violet:#6D4FC4; }
+  * { box-sizing: border-box; }
+  body { background: var(--paper); color: var(--ink); font: 14px/1.7 -apple-system, 'Segoe UI', system-ui, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-family: Georgia, serif; font-size: 30px; font-weight: 600; margin: 0 0 6px; }
+  .updated { color: var(--dim); font-size: 12.5px; margin-bottom: 32px; }
+  h2 { font-size: 15px; margin: 34px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--hair); }
+  p, li { color: #37322A; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  a { color: var(--violet); }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); text-decoration: none; }
+  .note { background: #F1EDFB; border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #4B3E80; margin-top: 32px; }
+</style>
+</head>
+<body>
+<a class="back" href="index.html">&larr; Engagement Predictor</a>
+<h1>Privacy Policy</h1>
+<div class="updated">Effective date: 20 July 2026</div>
+
+<p>Engagement Predictor ("the tool") is a personal analytics tool that predicts how a YouTube video
+or Instagram post is likely to perform before it's published. It is developed and operated by an
+individual developer, not a company. This page explains what data the tool touches and what happens
+to it.</p>
+
+<h2>What data is accessed</h2>
+<ul>
+  <li><strong>YouTube (via the YouTube Data API):</strong> public channel information (name, subscriber
+    count, video count), public video metadata and statistics (titles, descriptions, tags, thumbnails,
+    view/like/comment counts), and the text of public top-level comments.</li>
+  <li><strong>Instagram (via the Instagram Graph API, and a public-page fallback when Graph access isn't
+    available):</strong> public profile information for professional (Business/Creator) accounts —
+    name, bio, follower/following/media counts — and public post data — captions, thumbnails, and
+    like/comment counts. Instagram does not expose view counts publicly, so the tool never collects them.</li>
+  <li><strong>Draft content you supply yourself:</strong> if you upload a draft video file to test a
+    prediction before publishing, that file is analyzed only on your own machine and is never uploaded
+    to YouTube, Instagram, Meta, or any third party.</li>
+</ul>
+<p>All of the above is data these platforms already make publicly available about public accounts and
+public posts. The tool does not access private messages, private accounts, personal contact details,
+or anything behind a login wall.</p>
+
+<h2>Where the data goes</h2>
+<p>Engagement Predictor runs entirely on your own computer. There is no cloud server, no hosted backend,
+and no third party that receives a copy of this data. Everything — the SQLite database, trained models,
+and any uploaded draft files — is stored locally in a folder on your machine and stays there until you
+delete it.</p>
+
+<h2>How the data is used</h2>
+<p>Collected data is used solely to compute the statistics and predictions shown inside the tool: typical
+performance for an account, a forecast range for a planned post, and plain-language explanations of that
+forecast. Comment text is analyzed locally (sentiment, common questions/requests) to summarize what an
+audience is asking for.</p>
+<p>Data is never sold, rented, shared with advertisers, combined with data from other sources to build
+advertising profiles, or used for any purpose other than generating the predictions and summaries the
+tool displays to the person using it.</p>
+
+<h2>Retention and deletion</h2>
+<p>Because everything is stored locally, you are in full control of retention. Deleting the tool's data
+folder permanently removes all collected data. Nothing persists anywhere else.</p>
+
+<h2>Children's privacy</h2>
+<p>This tool is not directed at children and is not knowingly used to collect data about children under 13.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the effective date above will be updated.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to
+<a href="mailto:gamerdezro@gmail.com">gamerdezro@gmail.com</a>.</p>
+
+<div class="note">This tool accesses Instagram and YouTube data solely to display performance
+predictions to the person operating it, and does not share that data with any third party.</div>
+</body>
+</html>
